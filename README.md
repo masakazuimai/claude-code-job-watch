@@ -75,6 +75,8 @@ From a Claude Code session, add the marketplace with `/plugin marketplace add ma
 
 The plugin adds one skill, `job-watch-setup`, that walks Claude through the mail and watchdog setup described in this README, with no hooks or MCP servers and nothing running on install.
 
+The plugin folder `orectic-job-watch/` contains only the setup skill, and the tools run from your copy of this repository.
+
 Example prompts
 
 - “Set up completion-report mail for my launchd job that runs `claude -p` every morning.”
@@ -162,6 +164,8 @@ claude plugin install orectic-job-watch@orectic
 Claude Code のセッション内では、`/plugin marketplace add masakazuimai/claude-code-job-watch` でマーケットプレイスを追加できます。
 
 このプラグインが追加するのは、README にあるメールと見張り役の設定を Claude に案内するスキル `job-watch-setup` ひとつで、フックや MCP サーバーはなく、インストール時に実行される処理もありません。
+
+プラグインフォルダー `orectic-job-watch/` に含まれるのは設定用のスキルだけで、ツールは手元にあるこのリポジトリのコピーから使います。
 
 プロンプトの例
 

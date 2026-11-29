@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "orectic-job-watch",
-      "source": "./",
+      "source": "./orectic-job-watch",
       "description": "Provides completion-report mail and a nightly watchdog for Claude Code jobs scheduled with launchd or cron, using only the Python 3 standard library."
     }
   ]
