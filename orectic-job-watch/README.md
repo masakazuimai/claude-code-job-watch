@@ -27,6 +27,14 @@ claude plugin install orectic-job-watch@orectic
 - “Add the nightly watchdog for my scheduled `claude -p` cron jobs on WSL.”
 - “My scheduled `claude -p` job stopped sending reports. Check the unsent folder and the watchdog.”
 
+## Privacy
+
+The plugin and the tools collect nothing for the author. There is no telemetry,
+no analytics and no account. The only network connection the tools make is to the
+SMTP server you configure, and reports go only to the recipient you set. Report
+copies, unsent reports and watchdog state stay in local files on your machine.
+The skill does not read your mail settings file or credentials.
+
 ## Troubleshooting and support
 
 For setup and mail delivery help, see the [repository README](https://github.com/masakazuimai/claude-code-job-watch#readme).

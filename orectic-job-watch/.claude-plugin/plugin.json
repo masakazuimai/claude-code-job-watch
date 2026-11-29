@@ -10,5 +10,8 @@
   "homepage": "https://github.com/masakazuimai/claude-code-job-watch",
   "repository": "https://github.com/masakazuimai/claude-code-job-watch",
   "license": "MIT",
+  "documentationUrl": "https://github.com/masakazuimai/claude-code-job-watch/tree/main/orectic-job-watch#readme",
+  "privacyPolicyUrl": "https://github.com/masakazuimai/claude-code-job-watch/tree/main/orectic-job-watch#privacy",
+  "supportUrl": "https://github.com/masakazuimai/claude-code-job-watch/issues",
   "keywords": ["claude-code", "launchd", "cron", "monitoring", "watchdog", "automation"]
 }
