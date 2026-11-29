@@ -1,0 +1,15 @@
+{
+  "name": "orectic",
+  "owner": {
+    "name": "Orectic",
+    "url": "https://orecticdesign.com"
+  },
+  "description": "A marketplace for Orectic Job Watch.",
+  "plugins": [
+    {
+      "name": "orectic-job-watch",
+      "source": "./",
+      "description": "Provides completion-report mail and a nightly watchdog for Claude Code jobs scheduled with launchd or cron, using only the Python 3 standard library."
+    }
+  ]
+}

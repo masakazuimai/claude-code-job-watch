@@ -1,0 +1,14 @@
+{
+  "name": "orectic-job-watch",
+  "displayName": "Orectic Job Watch",
+  "version": "0.1.0",
+  "description": "Provides completion-report mail and a nightly watchdog for Claude Code jobs scheduled with launchd or cron, using only the Python 3 standard library.",
+  "author": {
+    "name": "Orectic",
+    "url": "https://orecticdesign.com"
+  },
+  "homepage": "https://github.com/masakazuimai/claude-code-job-watch",
+  "repository": "https://github.com/masakazuimai/claude-code-job-watch",
+  "license": "MIT",
+  "keywords": ["claude-code", "launchd", "cron", "monitoring", "watchdog", "automation"]
+}

@@ -64,6 +64,25 @@ Run it nightly with `templates/watch.plist` (macOS: replace `__HOME__`, copy to 
 `launchctl bootstrap gui/$(id -u) <plist>`) or `templates/crontab.example` (Linux/WSL).
 Details: [`watch/README.md`](watch/README.md).
 
+## Use as a Claude Code plugin
+
+```bash
+claude plugin marketplace add masakazuimai/claude-code-job-watch
+claude plugin install orectic-job-watch@orectic
+```
+
+From a Claude Code session, add the marketplace with `/plugin marketplace add masakazuimai/claude-code-job-watch`.
+
+The plugin adds one skill, `job-watch-setup`, that walks Claude through the mail and watchdog setup described in this README, with no hooks or MCP servers and nothing running on install.
+
+Example prompts
+
+- “Set up completion-report mail for my launchd job that runs `claude -p` every morning.”
+- “Add the nightly watchdog for my scheduled `claude -p` cron jobs on WSL.”
+- “My scheduled `claude -p` job stopped sending reports. Check the unsent folder and the watchdog.”
+
+Reports go only to the SMTP server you configure. For support, [open a GitHub issue](https://github.com/masakazuimai/claude-code-job-watch/issues).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
@@ -132,6 +151,25 @@ AIORG_MAIL_DRY_RUN=1 bash watch/run.sh            # 1回試す
 毎晩動かすには、`templates/watch.plist`（macOS：`__HOME__` を置き換えて `~/Library/LaunchAgents` に写し、
 `launchctl bootstrap gui/$(id -u) <plist>`）か、`templates/crontab.example`（Linux・WSL）を使います。
 くわしくは [`watch/README.md`](watch/README.md) を見てください。
+
+### Claude Code のプラグインとして使う
+
+```bash
+claude plugin marketplace add masakazuimai/claude-code-job-watch
+claude plugin install orectic-job-watch@orectic
+```
+
+Claude Code のセッション内では、`/plugin marketplace add masakazuimai/claude-code-job-watch` でマーケットプレイスを追加できます。
+
+このプラグインが追加するのは、README にあるメールと見張り役の設定を Claude に案内するスキル `job-watch-setup` ひとつで、フックや MCP サーバーはなく、インストール時に実行される処理もありません。
+
+プロンプトの例
+
+- 「毎朝 `claude -p` を実行する launchd ジョブに完了報告メールを設定して」
+- 「WSL の cron で定期実行している `claude -p` ジョブに、毎晩の見張り役を追加して」
+- 「定期実行している `claude -p` ジョブの報告が届かなくなったので、`unsent/` と見張り役を確認して」
+
+報告は設定した SMTP サーバーだけに送信されます。サポートが必要な場合は [GitHub で Issue を作成してください](https://github.com/masakazuimai/claude-code-job-watch/issues)。
 
 ### ライセンス
 
