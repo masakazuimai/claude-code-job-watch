@@ -85,6 +85,12 @@ Example prompts
 
 Reports go only to the SMTP server you configure. For support, [open a GitHub issue](https://github.com/masakazuimai/claude-code-job-watch/issues).
 
+## Feedback / Feature requests
+
+[Send feedback or feature requests](mailto:feedback@orecticdesign.com?subject=%5BAI%E7%B5%84%E7%B9%94%E3%82%AD%E3%83%83%E3%83%88%5D%20Feedback&body=Where%20you%20were%20using%20it%3A%0AWhat%20went%20wrong%20%2F%20what%20you%20would%20like%3A) for this sample and the AI Org Kit.
+
+We use your feedback to improve the kit. We may not be able to reply to every message.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
@@ -174,6 +180,12 @@ Claude Code のセッション内では、`/plugin marketplace add masakazuimai/
 - 「定期実行している `claude -p` ジョブの報告が届かなくなったので、`unsent/` と見張り役を確認して」
 
 報告は設定した SMTP サーバーだけに送信されます。サポートが必要な場合は [GitHub で Issue を作成してください](https://github.com/masakazuimai/claude-code-job-watch/issues)。
+
+### ご意見・ご要望
+
+このサンプルとAI組織キットへの[ご意見・ご要望をメールで送る](mailto:feedback@orecticdesign.com?subject=%5BAI%E7%B5%84%E7%B9%94%E3%82%AD%E3%83%83%E3%83%88%5D%20%E3%81%94%E6%84%8F%E8%A6%8B%E3%83%BB%E3%81%94%E8%A6%81%E6%9C%9B&body=%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E7%94%BB%E9%9D%A2%EF%BC%9A%0A%E5%9B%B0%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%83%BB%E6%AC%B2%E3%81%97%E3%81%84%E6%A9%9F%E8%83%BD%EF%BC%9A)。
+
+いただいた声は次の改善に使います。すべてに返事ができないことがあります。
 
 ### ライセンス
 
